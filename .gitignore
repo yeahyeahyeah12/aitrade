@@ -1,0 +1,8 @@
+.agents/
+.codex/
+.excel-build/node_modules/
+
+outputs/**/*.inspect.ndjson
+outputs/**/*.png
+outputs/**/~$*
+~$*
